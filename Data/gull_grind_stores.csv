@@ -1,0 +1,6 @@
+store_id,store_name,area,store_type,opened,seats,latitude,longitude,seasonal
+S01,Downtown St. Catharines,St. Catharines,commuter,2019-03-01,32,43.1594,-79.2469,no
+S02,Port Dalhousie Waterfront,St. Catharines,waterfront,2020-05-15,18,43.2007,-79.2668,yes
+S03,Niagara-on-the-Lake,Niagara-on-the-Lake,tourist,2018-06-01,24,43.2549,-79.0726,no
+S04,Brock University Campus,St. Catharines,campus,2021-09-01,40,43.1176,-79.2477,no
+S05,Niagara Falls Clifton Hill,Niagara Falls,tourist,2024-05-17,36,43.0912,-79.0755,no

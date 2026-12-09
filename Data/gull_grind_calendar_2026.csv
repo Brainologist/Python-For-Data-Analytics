@@ -1,0 +1,1826 @@
+date,store_id,store_name,open,holiday,event,brock_session,promo
+2026-01-01,S01,Downtown St. Catharines,0,New Year's Day,,break,0
+2026-01-01,S02,Port Dalhousie Waterfront,0,New Year's Day,,break,0
+2026-01-01,S03,Niagara-on-the-Lake,1,New Year's Day,,break,0
+2026-01-01,S04,Brock University Campus,0,New Year's Day,,break,0
+2026-01-01,S05,Niagara Falls Clifton Hill,1,New Year's Day,,break,0
+2026-01-02,S01,Downtown St. Catharines,1,,,break,0
+2026-01-02,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-01-02,S03,Niagara-on-the-Lake,1,,,break,0
+2026-01-02,S04,Brock University Campus,0,,,break,0
+2026-01-02,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-01-03,S01,Downtown St. Catharines,1,,,break,0
+2026-01-03,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-01-03,S03,Niagara-on-the-Lake,1,,,break,0
+2026-01-03,S04,Brock University Campus,0,,,break,0
+2026-01-03,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-01-04,S01,Downtown St. Catharines,1,,,break,0
+2026-01-04,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-01-04,S03,Niagara-on-the-Lake,1,,,break,0
+2026-01-04,S04,Brock University Campus,0,,,break,0
+2026-01-04,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-01-05,S01,Downtown St. Catharines,1,,,break,0
+2026-01-05,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-01-05,S03,Niagara-on-the-Lake,1,,,break,0
+2026-01-05,S04,Brock University Campus,1,,,break,0
+2026-01-05,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-01-06,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-06,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-06,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-06,S04,Brock University Campus,1,,,classes,0
+2026-01-06,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-07,S01,Downtown St. Catharines,1,,,classes,1
+2026-01-07,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-07,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-07,S04,Brock University Campus,1,,,classes,0
+2026-01-07,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-01-08,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-08,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-08,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-08,S04,Brock University Campus,1,,,classes,1
+2026-01-08,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-09,S01,Downtown St. Catharines,1,,,classes,1
+2026-01-09,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-09,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-09,S04,Brock University Campus,1,,,classes,0
+2026-01-09,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-10,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-10,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-10,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-10,S04,Brock University Campus,0,,,classes,0
+2026-01-10,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-11,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-11,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-11,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-11,S04,Brock University Campus,0,,,classes,0
+2026-01-11,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-12,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-12,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-12,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-12,S04,Brock University Campus,1,,,classes,0
+2026-01-12,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-13,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-13,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-13,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-13,S04,Brock University Campus,1,,,classes,1
+2026-01-13,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-14,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-14,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-14,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-14,S04,Brock University Campus,1,,,classes,0
+2026-01-14,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-15,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-15,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-15,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-15,S04,Brock University Campus,1,,,classes,0
+2026-01-15,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-16,S01,Downtown St. Catharines,1,,Icewine Festival,classes,0
+2026-01-16,S02,Port Dalhousie Waterfront,0,,Icewine Festival,classes,0
+2026-01-16,S03,Niagara-on-the-Lake,1,,Icewine Festival,classes,0
+2026-01-16,S04,Brock University Campus,1,,Icewine Festival,classes,0
+2026-01-16,S05,Niagara Falls Clifton Hill,1,,Icewine Festival,classes,0
+2026-01-17,S01,Downtown St. Catharines,1,,Icewine Festival,classes,0
+2026-01-17,S02,Port Dalhousie Waterfront,0,,Icewine Festival,classes,0
+2026-01-17,S03,Niagara-on-the-Lake,1,,Icewine Festival,classes,0
+2026-01-17,S04,Brock University Campus,0,,Icewine Festival,classes,0
+2026-01-17,S05,Niagara Falls Clifton Hill,1,,Icewine Festival,classes,0
+2026-01-18,S01,Downtown St. Catharines,1,,Icewine Festival,classes,0
+2026-01-18,S02,Port Dalhousie Waterfront,0,,Icewine Festival,classes,0
+2026-01-18,S03,Niagara-on-the-Lake,1,,Icewine Festival,classes,0
+2026-01-18,S04,Brock University Campus,0,,Icewine Festival,classes,0
+2026-01-18,S05,Niagara Falls Clifton Hill,1,,Icewine Festival,classes,0
+2026-01-19,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-19,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-19,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-19,S04,Brock University Campus,1,,,classes,0
+2026-01-19,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-20,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-20,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-20,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-20,S04,Brock University Campus,1,,,classes,0
+2026-01-20,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-21,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-21,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-21,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-21,S04,Brock University Campus,1,,,classes,1
+2026-01-21,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-22,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-22,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-22,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-22,S04,Brock University Campus,1,,,classes,0
+2026-01-22,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-23,S01,Downtown St. Catharines,1,,Icewine Festival,classes,0
+2026-01-23,S02,Port Dalhousie Waterfront,0,,Icewine Festival,classes,0
+2026-01-23,S03,Niagara-on-the-Lake,1,,Icewine Festival,classes,0
+2026-01-23,S04,Brock University Campus,1,,Icewine Festival,classes,0
+2026-01-23,S05,Niagara Falls Clifton Hill,1,,Icewine Festival,classes,0
+2026-01-24,S01,Downtown St. Catharines,1,,Icewine Festival,classes,0
+2026-01-24,S02,Port Dalhousie Waterfront,0,,Icewine Festival,classes,0
+2026-01-24,S03,Niagara-on-the-Lake,1,,Icewine Festival,classes,0
+2026-01-24,S04,Brock University Campus,0,,Icewine Festival,classes,0
+2026-01-24,S05,Niagara Falls Clifton Hill,1,,Icewine Festival,classes,0
+2026-01-25,S01,Downtown St. Catharines,1,,Icewine Festival,classes,0
+2026-01-25,S02,Port Dalhousie Waterfront,0,,Icewine Festival,classes,0
+2026-01-25,S03,Niagara-on-the-Lake,1,,Icewine Festival,classes,0
+2026-01-25,S04,Brock University Campus,0,,Icewine Festival,classes,0
+2026-01-25,S05,Niagara Falls Clifton Hill,1,,Icewine Festival,classes,0
+2026-01-26,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-26,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-26,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-26,S04,Brock University Campus,1,,,classes,0
+2026-01-26,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-27,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-27,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-27,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-27,S04,Brock University Campus,1,,,classes,0
+2026-01-27,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-01-28,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-28,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-28,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-01-28,S04,Brock University Campus,1,,,classes,0
+2026-01-28,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-01-29,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-29,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-29,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-29,S04,Brock University Campus,1,,,classes,0
+2026-01-29,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-30,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-30,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-30,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-30,S04,Brock University Campus,1,,,classes,0
+2026-01-30,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-01-31,S01,Downtown St. Catharines,1,,,classes,0
+2026-01-31,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-01-31,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-01-31,S04,Brock University Campus,0,,,classes,0
+2026-01-31,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-01,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-01,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-01,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-01,S04,Brock University Campus,0,,,classes,0
+2026-02-01,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-02,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-02,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-02,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-02,S04,Brock University Campus,1,,,classes,0
+2026-02-02,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-03,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-03,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-03,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-03,S04,Brock University Campus,1,,,classes,1
+2026-02-03,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-04,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-04,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-04,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-04,S04,Brock University Campus,1,,,classes,0
+2026-02-04,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-05,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-05,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-05,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-05,S04,Brock University Campus,1,,,classes,0
+2026-02-05,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-06,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-06,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-06,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-06,S04,Brock University Campus,1,,,classes,0
+2026-02-06,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-02-07,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-07,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-07,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-07,S04,Brock University Campus,0,,,classes,0
+2026-02-07,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-08,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-08,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-08,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-08,S04,Brock University Campus,0,,,classes,0
+2026-02-08,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-09,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-09,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-09,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-09,S04,Brock University Campus,1,,,classes,0
+2026-02-09,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-10,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-10,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-10,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-10,S04,Brock University Campus,1,,,classes,1
+2026-02-10,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-11,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-11,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-11,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-11,S04,Brock University Campus,1,,,classes,0
+2026-02-11,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-12,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-12,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-12,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-12,S04,Brock University Campus,1,,,classes,0
+2026-02-12,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-13,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-13,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-13,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-13,S04,Brock University Campus,1,,,classes,0
+2026-02-13,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-14,S01,Downtown St. Catharines,1,,,classes,1
+2026-02-14,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-14,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-14,S04,Brock University Campus,0,,,classes,0
+2026-02-14,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-15,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-15,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-15,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-15,S04,Brock University Campus,0,,,classes,0
+2026-02-15,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-16,S01,Downtown St. Catharines,1,Family Day,,reading_week,0
+2026-02-16,S02,Port Dalhousie Waterfront,0,Family Day,,reading_week,0
+2026-02-16,S03,Niagara-on-the-Lake,1,Family Day,,reading_week,0
+2026-02-16,S04,Brock University Campus,0,Family Day,,reading_week,0
+2026-02-16,S05,Niagara Falls Clifton Hill,1,Family Day,,reading_week,0
+2026-02-17,S01,Downtown St. Catharines,1,,,reading_week,0
+2026-02-17,S02,Port Dalhousie Waterfront,0,,,reading_week,0
+2026-02-17,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-02-17,S04,Brock University Campus,1,,,reading_week,0
+2026-02-17,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-02-18,S01,Downtown St. Catharines,1,,,reading_week,0
+2026-02-18,S02,Port Dalhousie Waterfront,0,,,reading_week,0
+2026-02-18,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-02-18,S04,Brock University Campus,1,,,reading_week,0
+2026-02-18,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-02-19,S01,Downtown St. Catharines,1,,,reading_week,0
+2026-02-19,S02,Port Dalhousie Waterfront,0,,,reading_week,0
+2026-02-19,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-02-19,S04,Brock University Campus,1,,,reading_week,0
+2026-02-19,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-02-20,S01,Downtown St. Catharines,1,,,reading_week,0
+2026-02-20,S02,Port Dalhousie Waterfront,0,,,reading_week,0
+2026-02-20,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-02-20,S04,Brock University Campus,1,,,reading_week,0
+2026-02-20,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-02-21,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-21,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-21,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-21,S04,Brock University Campus,0,,,classes,0
+2026-02-21,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-22,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-22,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-22,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-22,S04,Brock University Campus,0,,,classes,0
+2026-02-22,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-23,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-23,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-23,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-02-23,S04,Brock University Campus,1,,,classes,0
+2026-02-23,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-24,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-24,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-24,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-24,S04,Brock University Campus,1,,,classes,0
+2026-02-24,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-25,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-25,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-25,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-25,S04,Brock University Campus,1,,,classes,0
+2026-02-25,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-02-26,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-26,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-26,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-26,S04,Brock University Campus,1,,,classes,0
+2026-02-26,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-27,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-27,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-27,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-27,S04,Brock University Campus,1,,,classes,0
+2026-02-27,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-02-28,S01,Downtown St. Catharines,1,,,classes,0
+2026-02-28,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-02-28,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-02-28,S04,Brock University Campus,0,,,classes,0
+2026-02-28,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-03-01,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-01,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-01,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-01,S04,Brock University Campus,0,,,classes,0
+2026-03-01,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-02,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-02,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-02,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-03-02,S04,Brock University Campus,1,,,classes,0
+2026-03-02,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-03,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-03,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-03,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-03-03,S04,Brock University Campus,1,,,classes,0
+2026-03-03,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-04,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-04,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-04,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-04,S04,Brock University Campus,1,,,classes,0
+2026-03-04,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-05,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-05,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-05,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-05,S04,Brock University Campus,1,,,classes,0
+2026-03-05,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-06,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-06,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-06,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-06,S04,Brock University Campus,1,,,classes,0
+2026-03-06,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-07,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-07,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-07,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-07,S04,Brock University Campus,0,,,classes,0
+2026-03-07,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-08,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-08,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-08,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-08,S04,Brock University Campus,0,,,classes,0
+2026-03-08,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-09,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-09,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-09,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-09,S04,Brock University Campus,1,,,classes,0
+2026-03-09,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-10,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-10,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-10,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-10,S04,Brock University Campus,1,,,classes,0
+2026-03-10,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-11,S01,Downtown St. Catharines,1,,,classes,1
+2026-03-11,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-11,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-11,S04,Brock University Campus,1,,,classes,0
+2026-03-11,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-12,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-12,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-12,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-12,S04,Brock University Campus,1,,,classes,0
+2026-03-12,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-13,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-13,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-13,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-13,S04,Brock University Campus,1,,,classes,0
+2026-03-13,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-14,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-14,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-14,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-14,S04,Brock University Campus,0,,,classes,0
+2026-03-14,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-15,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-15,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-15,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-15,S04,Brock University Campus,0,,,classes,0
+2026-03-15,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-16,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-16,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-16,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-16,S04,Brock University Campus,1,,,classes,0
+2026-03-16,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-17,S01,Downtown St. Catharines,1,,,classes,1
+2026-03-17,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-17,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-17,S04,Brock University Campus,1,,,classes,0
+2026-03-17,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-18,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-18,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-18,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-18,S04,Brock University Campus,1,,,classes,0
+2026-03-18,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-19,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-19,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-19,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-19,S04,Brock University Campus,1,,,classes,0
+2026-03-19,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-20,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-20,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-20,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-20,S04,Brock University Campus,1,,,classes,0
+2026-03-20,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-21,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-21,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-21,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-21,S04,Brock University Campus,0,,,classes,0
+2026-03-21,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-22,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-22,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-22,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-22,S04,Brock University Campus,0,,,classes,0
+2026-03-22,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-23,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-23,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-23,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-23,S04,Brock University Campus,1,,,classes,0
+2026-03-23,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-24,S01,Downtown St. Catharines,1,,,classes,1
+2026-03-24,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-24,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-03-24,S04,Brock University Campus,1,,,classes,1
+2026-03-24,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-25,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-25,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-25,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-25,S04,Brock University Campus,1,,,classes,0
+2026-03-25,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-03-26,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-26,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-26,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-26,S04,Brock University Campus,1,,,classes,0
+2026-03-26,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-27,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-27,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-27,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-27,S04,Brock University Campus,1,,,classes,0
+2026-03-27,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-28,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-28,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-28,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-28,S04,Brock University Campus,0,,,classes,0
+2026-03-28,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-29,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-29,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-29,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-29,S04,Brock University Campus,0,,,classes,0
+2026-03-29,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-30,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-30,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-30,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-30,S04,Brock University Campus,1,,,classes,0
+2026-03-30,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-03-31,S01,Downtown St. Catharines,1,,,classes,0
+2026-03-31,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-03-31,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-03-31,S04,Brock University Campus,1,,,classes,0
+2026-03-31,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-04-01,S01,Downtown St. Catharines,1,,,classes,1
+2026-04-01,S02,Port Dalhousie Waterfront,1,,,classes,1
+2026-04-01,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-04-01,S04,Brock University Campus,1,,,classes,0
+2026-04-01,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-04-02,S01,Downtown St. Catharines,1,,,classes,0
+2026-04-02,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-04-02,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-04-02,S04,Brock University Campus,1,,,classes,0
+2026-04-02,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-04-03,S01,Downtown St. Catharines,1,Good Friday,,classes,0
+2026-04-03,S02,Port Dalhousie Waterfront,1,Good Friday,,classes,0
+2026-04-03,S03,Niagara-on-the-Lake,1,Good Friday,,classes,0
+2026-04-03,S04,Brock University Campus,0,Good Friday,,classes,0
+2026-04-03,S05,Niagara Falls Clifton Hill,1,Good Friday,,classes,0
+2026-04-04,S01,Downtown St. Catharines,1,,,break,0
+2026-04-04,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-04-04,S03,Niagara-on-the-Lake,1,,,break,0
+2026-04-04,S04,Brock University Campus,0,,,break,0
+2026-04-04,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-04-05,S01,Downtown St. Catharines,1,,,break,0
+2026-04-05,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-04-05,S03,Niagara-on-the-Lake,1,,,break,0
+2026-04-05,S04,Brock University Campus,0,,,break,0
+2026-04-05,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-04-06,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-06,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-06,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-06,S04,Brock University Campus,1,,,exams,0
+2026-04-06,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-07,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-07,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-07,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-07,S04,Brock University Campus,1,,,exams,0
+2026-04-07,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-08,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-08,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-08,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-08,S04,Brock University Campus,1,,,exams,1
+2026-04-08,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-09,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-09,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-09,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-09,S04,Brock University Campus,1,,,exams,0
+2026-04-09,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-10,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-10,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-10,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-10,S04,Brock University Campus,1,,,exams,0
+2026-04-10,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-11,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-11,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-11,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-11,S04,Brock University Campus,0,,,exams,0
+2026-04-11,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-12,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-12,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-12,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-12,S04,Brock University Campus,0,,,exams,0
+2026-04-12,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-13,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-13,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-13,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-13,S04,Brock University Campus,1,,,exams,0
+2026-04-13,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-14,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-14,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-14,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-14,S04,Brock University Campus,1,,,exams,0
+2026-04-14,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-15,S01,Downtown St. Catharines,1,,,exams,1
+2026-04-15,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-15,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-15,S04,Brock University Campus,1,,,exams,0
+2026-04-15,S05,Niagara Falls Clifton Hill,1,,,exams,1
+2026-04-16,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-16,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-16,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-16,S04,Brock University Campus,1,,,exams,0
+2026-04-16,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-17,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-17,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-17,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-17,S04,Brock University Campus,1,,,exams,0
+2026-04-17,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-18,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-18,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-18,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-18,S04,Brock University Campus,0,,,exams,0
+2026-04-18,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-19,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-19,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-19,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-19,S04,Brock University Campus,0,,,exams,0
+2026-04-19,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-20,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-20,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-20,S03,Niagara-on-the-Lake,1,,,exams,1
+2026-04-20,S04,Brock University Campus,1,,,exams,0
+2026-04-20,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-21,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-21,S02,Port Dalhousie Waterfront,1,,,exams,1
+2026-04-21,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-21,S04,Brock University Campus,1,,,exams,0
+2026-04-21,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-22,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-22,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-22,S03,Niagara-on-the-Lake,1,,,exams,1
+2026-04-22,S04,Brock University Campus,1,,,exams,0
+2026-04-22,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-23,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-23,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-23,S03,Niagara-on-the-Lake,1,,,exams,1
+2026-04-23,S04,Brock University Campus,1,,,exams,0
+2026-04-23,S05,Niagara Falls Clifton Hill,1,,,exams,1
+2026-04-24,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-24,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-24,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-24,S04,Brock University Campus,1,,,exams,0
+2026-04-24,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-25,S01,Downtown St. Catharines,1,,,exams,0
+2026-04-25,S02,Port Dalhousie Waterfront,1,,,exams,0
+2026-04-25,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-04-25,S04,Brock University Campus,0,,,exams,0
+2026-04-25,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-04-26,S01,Downtown St. Catharines,1,,,break,0
+2026-04-26,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-04-26,S03,Niagara-on-the-Lake,1,,,break,1
+2026-04-26,S04,Brock University Campus,0,,,break,0
+2026-04-26,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-04-27,S01,Downtown St. Catharines,1,,,break,0
+2026-04-27,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-04-27,S03,Niagara-on-the-Lake,1,,,break,0
+2026-04-27,S04,Brock University Campus,1,,,break,0
+2026-04-27,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-04-28,S01,Downtown St. Catharines,1,,,break,0
+2026-04-28,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-04-28,S03,Niagara-on-the-Lake,1,,,break,0
+2026-04-28,S04,Brock University Campus,1,,,break,0
+2026-04-28,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-04-29,S01,Downtown St. Catharines,1,,,break,0
+2026-04-29,S02,Port Dalhousie Waterfront,1,,,break,1
+2026-04-29,S03,Niagara-on-the-Lake,1,,,break,0
+2026-04-29,S04,Brock University Campus,1,,,break,0
+2026-04-29,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-04-30,S01,Downtown St. Catharines,1,,,break,0
+2026-04-30,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-04-30,S03,Niagara-on-the-Lake,1,,,break,0
+2026-04-30,S04,Brock University Campus,1,,,break,0
+2026-04-30,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-05-01,S01,Downtown St. Catharines,1,,,break,0
+2026-05-01,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-05-01,S03,Niagara-on-the-Lake,1,,,break,0
+2026-05-01,S04,Brock University Campus,1,,,break,0
+2026-05-01,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-05-02,S01,Downtown St. Catharines,1,,,break,0
+2026-05-02,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-05-02,S03,Niagara-on-the-Lake,1,,,break,0
+2026-05-02,S04,Brock University Campus,0,,,break,0
+2026-05-02,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-05-03,S01,Downtown St. Catharines,1,,,break,0
+2026-05-03,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-05-03,S03,Niagara-on-the-Lake,1,,,break,0
+2026-05-03,S04,Brock University Campus,0,,,break,0
+2026-05-03,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-05-04,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-04,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-04,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-04,S04,Brock University Campus,1,,,summer_session,0
+2026-05-04,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-05-05,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-05,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-05-05,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-05,S04,Brock University Campus,1,,,summer_session,0
+2026-05-05,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-06,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-06,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-06,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-06,S04,Brock University Campus,1,,,summer_session,0
+2026-05-06,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-07,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-07,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-07,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-07,S04,Brock University Campus,1,,,summer_session,1
+2026-05-07,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-08,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-08,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-08,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-08,S04,Brock University Campus,1,,,summer_session,0
+2026-05-08,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-09,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-09,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-09,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-09,S04,Brock University Campus,0,,,summer_session,0
+2026-05-09,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-10,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-10,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-05-10,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-10,S04,Brock University Campus,0,,,summer_session,0
+2026-05-10,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-11,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-11,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-11,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-11,S04,Brock University Campus,1,,,summer_session,0
+2026-05-11,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-12,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-05-12,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-12,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-12,S04,Brock University Campus,1,,,summer_session,0
+2026-05-12,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-13,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-13,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-13,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-13,S04,Brock University Campus,1,,,summer_session,0
+2026-05-13,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-14,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-14,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-14,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-14,S04,Brock University Campus,1,,,summer_session,1
+2026-05-14,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-15,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-15,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-15,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-15,S04,Brock University Campus,1,,,summer_session,0
+2026-05-15,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-16,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-16,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-16,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-16,S04,Brock University Campus,0,,,summer_session,0
+2026-05-16,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-17,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-17,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-17,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-17,S04,Brock University Campus,0,,,summer_session,0
+2026-05-17,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-18,S01,Downtown St. Catharines,1,Victoria Day,,summer_session,0
+2026-05-18,S02,Port Dalhousie Waterfront,1,Victoria Day,,summer_session,0
+2026-05-18,S03,Niagara-on-the-Lake,1,Victoria Day,,summer_session,0
+2026-05-18,S04,Brock University Campus,0,Victoria Day,,summer_session,0
+2026-05-18,S05,Niagara Falls Clifton Hill,1,Victoria Day,,summer_session,0
+2026-05-19,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-19,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-19,S03,Niagara-on-the-Lake,1,,,summer_session,1
+2026-05-19,S04,Brock University Campus,1,,,summer_session,1
+2026-05-19,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-20,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-20,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-20,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-20,S04,Brock University Campus,1,,,summer_session,0
+2026-05-20,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-05-21,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-05-21,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-21,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-21,S04,Brock University Campus,1,,,summer_session,0
+2026-05-21,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-22,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-22,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-22,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-22,S04,Brock University Campus,1,,,summer_session,0
+2026-05-22,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-23,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-23,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-23,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-23,S04,Brock University Campus,0,,,summer_session,0
+2026-05-23,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-24,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-24,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-24,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-24,S04,Brock University Campus,0,,,summer_session,0
+2026-05-24,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-25,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-25,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-25,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-25,S04,Brock University Campus,1,,,summer_session,0
+2026-05-25,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-26,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-26,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-26,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-26,S04,Brock University Campus,1,,,summer_session,0
+2026-05-26,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-27,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-27,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-27,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-27,S04,Brock University Campus,1,,,summer_session,0
+2026-05-27,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-28,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-28,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-28,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-28,S04,Brock University Campus,1,,,summer_session,0
+2026-05-28,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-29,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-29,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-29,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-29,S04,Brock University Campus,1,,,summer_session,0
+2026-05-29,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-30,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-30,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-30,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-30,S04,Brock University Campus,0,,,summer_session,0
+2026-05-30,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-05-31,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-05-31,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-05-31,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-05-31,S04,Brock University Campus,0,,,summer_session,0
+2026-05-31,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-01,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-01,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-01,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-01,S04,Brock University Campus,1,,,summer_session,0
+2026-06-01,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-02,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-02,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-02,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-02,S04,Brock University Campus,1,,,summer_session,0
+2026-06-02,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-03,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-06-03,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-03,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-03,S04,Brock University Campus,1,,,summer_session,0
+2026-06-03,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-04,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-04,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-04,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-04,S04,Brock University Campus,1,,,summer_session,0
+2026-06-04,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-05,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-05,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-05,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-05,S04,Brock University Campus,1,,,summer_session,0
+2026-06-05,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-06,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-06,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-06,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-06,S04,Brock University Campus,0,,,summer_session,0
+2026-06-06,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-07,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-07,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-07,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-07,S04,Brock University Campus,0,,,summer_session,0
+2026-06-07,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-06-08,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-08,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-08,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-08,S04,Brock University Campus,1,,,summer_session,0
+2026-06-08,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-09,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-06-09,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-06-09,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-09,S04,Brock University Campus,1,,,summer_session,0
+2026-06-09,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-10,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-10,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-06-10,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-10,S04,Brock University Campus,1,,,summer_session,0
+2026-06-10,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-06-11,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-11,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-11,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-11,S04,Brock University Campus,1,,,summer_session,0
+2026-06-11,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-12,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-12,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-12,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-12,S04,Brock University Campus,1,,,summer_session,0
+2026-06-12,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-13,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-13,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-13,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-13,S04,Brock University Campus,0,,,summer_session,0
+2026-06-13,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-14,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-14,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-14,S03,Niagara-on-the-Lake,1,,,summer_session,1
+2026-06-14,S04,Brock University Campus,0,,,summer_session,0
+2026-06-14,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-15,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-15,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-15,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-15,S04,Brock University Campus,1,,,summer_session,0
+2026-06-15,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-16,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-16,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-16,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-16,S04,Brock University Campus,1,,,summer_session,1
+2026-06-16,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-17,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-17,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-06-17,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-17,S04,Brock University Campus,1,,,summer_session,0
+2026-06-17,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-18,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-18,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-06-18,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-18,S04,Brock University Campus,1,,,summer_session,0
+2026-06-18,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-19,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-19,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-19,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-19,S04,Brock University Campus,1,,,summer_session,0
+2026-06-19,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-06-20,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-20,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-20,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-20,S04,Brock University Campus,0,,,summer_session,0
+2026-06-20,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-21,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-21,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-21,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-21,S04,Brock University Campus,0,,,summer_session,0
+2026-06-21,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-22,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-22,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-22,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-22,S04,Brock University Campus,1,,,summer_session,0
+2026-06-22,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-23,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-23,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-23,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-23,S04,Brock University Campus,1,,,summer_session,0
+2026-06-23,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-24,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-06-24,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-06-24,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-24,S04,Brock University Campus,1,,,summer_session,0
+2026-06-24,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-25,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-25,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-25,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-25,S04,Brock University Campus,1,,,summer_session,0
+2026-06-25,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-26,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-26,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-26,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-26,S04,Brock University Campus,1,,,summer_session,0
+2026-06-26,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-27,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-27,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-27,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-27,S04,Brock University Campus,0,,,summer_session,0
+2026-06-27,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-28,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-28,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-28,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-28,S04,Brock University Campus,0,,,summer_session,0
+2026-06-28,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-29,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-29,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-29,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-29,S04,Brock University Campus,1,,,summer_session,1
+2026-06-29,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-06-30,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-06-30,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-06-30,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-06-30,S04,Brock University Campus,1,,,summer_session,0
+2026-06-30,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-01,S01,Downtown St. Catharines,1,Canada Day,,summer_session,0
+2026-07-01,S02,Port Dalhousie Waterfront,1,Canada Day,,summer_session,0
+2026-07-01,S03,Niagara-on-the-Lake,1,Canada Day,,summer_session,0
+2026-07-01,S04,Brock University Campus,0,Canada Day,,summer_session,0
+2026-07-01,S05,Niagara Falls Clifton Hill,1,Canada Day,,summer_session,0
+2026-07-02,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-07-02,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-02,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-02,S04,Brock University Campus,1,,,summer_session,0
+2026-07-02,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-03,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-03,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-03,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-03,S04,Brock University Campus,1,,,summer_session,0
+2026-07-03,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-04,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-04,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-04,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-04,S04,Brock University Campus,0,,,summer_session,0
+2026-07-04,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-05,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-05,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-05,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-05,S04,Brock University Campus,0,,,summer_session,0
+2026-07-05,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-06,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-06,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-06,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-06,S04,Brock University Campus,1,,,summer_session,0
+2026-07-06,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-07,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-07,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-07,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-07,S04,Brock University Campus,1,,,summer_session,0
+2026-07-07,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-08,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-08,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-08,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-08,S04,Brock University Campus,1,,,summer_session,1
+2026-07-08,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-09,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-09,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-09,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-09,S04,Brock University Campus,1,,,summer_session,0
+2026-07-09,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-10,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-10,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-10,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-10,S04,Brock University Campus,1,,,summer_session,0
+2026-07-10,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-11,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-11,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-11,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-11,S04,Brock University Campus,0,,,summer_session,0
+2026-07-11,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-12,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-12,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-12,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-12,S04,Brock University Campus,0,,,summer_session,0
+2026-07-12,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-13,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-13,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-13,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-13,S04,Brock University Campus,1,,,summer_session,0
+2026-07-13,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-14,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-14,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-14,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-14,S04,Brock University Campus,1,,,summer_session,1
+2026-07-14,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-15,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-07-15,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-15,S03,Niagara-on-the-Lake,1,,,summer_session,1
+2026-07-15,S04,Brock University Campus,1,,,summer_session,0
+2026-07-15,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-07-16,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-16,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-16,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-16,S04,Brock University Campus,1,,,summer_session,0
+2026-07-16,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-17,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-17,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-17,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-17,S04,Brock University Campus,1,,,summer_session,0
+2026-07-17,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-18,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-18,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-07-18,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-18,S04,Brock University Campus,0,,,summer_session,0
+2026-07-18,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-19,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-19,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-19,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-19,S04,Brock University Campus,0,,,summer_session,0
+2026-07-19,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-20,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-20,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-20,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-20,S04,Brock University Campus,1,,,summer_session,1
+2026-07-20,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-21,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-21,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-21,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-21,S04,Brock University Campus,1,,,summer_session,0
+2026-07-21,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-07-22,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-07-22,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-22,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-22,S04,Brock University Campus,1,,,summer_session,0
+2026-07-22,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-23,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-23,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-23,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-23,S04,Brock University Campus,1,,,summer_session,0
+2026-07-23,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-24,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-24,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-24,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-24,S04,Brock University Campus,1,,,summer_session,0
+2026-07-24,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-25,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-25,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-25,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-25,S04,Brock University Campus,0,,,summer_session,0
+2026-07-25,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-26,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-26,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-26,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-26,S04,Brock University Campus,0,,,summer_session,0
+2026-07-26,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-27,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-27,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-27,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-27,S04,Brock University Campus,1,,,summer_session,0
+2026-07-27,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-28,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-28,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-28,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-28,S04,Brock University Campus,1,,,summer_session,0
+2026-07-28,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-29,S01,Downtown St. Catharines,1,,,summer_session,1
+2026-07-29,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-29,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-29,S04,Brock University Campus,1,,,summer_session,0
+2026-07-29,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-07-30,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-30,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-30,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-30,S04,Brock University Campus,1,,,summer_session,0
+2026-07-30,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-07-31,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-07-31,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-07-31,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-07-31,S04,Brock University Campus,1,,,summer_session,0
+2026-07-31,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-01,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-01,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-01,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-01,S04,Brock University Campus,0,,,summer_session,0
+2026-08-01,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-02,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-02,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-02,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-02,S04,Brock University Campus,0,,,summer_session,0
+2026-08-02,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-03,S01,Downtown St. Catharines,1,Civic Holiday,,summer_session,0
+2026-08-03,S02,Port Dalhousie Waterfront,1,Civic Holiday,,summer_session,0
+2026-08-03,S03,Niagara-on-the-Lake,1,Civic Holiday,,summer_session,0
+2026-08-03,S04,Brock University Campus,0,Civic Holiday,,summer_session,0
+2026-08-03,S05,Niagara Falls Clifton Hill,1,Civic Holiday,,summer_session,0
+2026-08-04,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-04,S02,Port Dalhousie Waterfront,1,,,summer_session,1
+2026-08-04,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-04,S04,Brock University Campus,1,,,summer_session,0
+2026-08-04,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-05,S01,Downtown St. Catharines,1,,Henley Regatta,summer_session,0
+2026-08-05,S02,Port Dalhousie Waterfront,1,,Henley Regatta,summer_session,0
+2026-08-05,S03,Niagara-on-the-Lake,1,,Henley Regatta,summer_session,0
+2026-08-05,S04,Brock University Campus,1,,Henley Regatta,summer_session,0
+2026-08-05,S05,Niagara Falls Clifton Hill,1,,Henley Regatta,summer_session,0
+2026-08-06,S01,Downtown St. Catharines,1,,Henley Regatta,summer_session,0
+2026-08-06,S02,Port Dalhousie Waterfront,1,,Henley Regatta,summer_session,0
+2026-08-06,S03,Niagara-on-the-Lake,1,,Henley Regatta,summer_session,0
+2026-08-06,S04,Brock University Campus,1,,Henley Regatta,summer_session,0
+2026-08-06,S05,Niagara Falls Clifton Hill,1,,Henley Regatta,summer_session,0
+2026-08-07,S01,Downtown St. Catharines,1,,Henley Regatta,summer_session,0
+2026-08-07,S02,Port Dalhousie Waterfront,1,,Henley Regatta,summer_session,0
+2026-08-07,S03,Niagara-on-the-Lake,1,,Henley Regatta,summer_session,0
+2026-08-07,S04,Brock University Campus,1,,Henley Regatta,summer_session,0
+2026-08-07,S05,Niagara Falls Clifton Hill,1,,Henley Regatta,summer_session,0
+2026-08-08,S01,Downtown St. Catharines,1,,Henley Regatta,summer_session,0
+2026-08-08,S02,Port Dalhousie Waterfront,1,,Henley Regatta,summer_session,0
+2026-08-08,S03,Niagara-on-the-Lake,1,,Henley Regatta,summer_session,0
+2026-08-08,S04,Brock University Campus,0,,Henley Regatta,summer_session,0
+2026-08-08,S05,Niagara Falls Clifton Hill,1,,Henley Regatta,summer_session,0
+2026-08-09,S01,Downtown St. Catharines,1,,Henley Regatta,summer_session,0
+2026-08-09,S02,Port Dalhousie Waterfront,1,,Henley Regatta,summer_session,0
+2026-08-09,S03,Niagara-on-the-Lake,1,,Henley Regatta,summer_session,0
+2026-08-09,S04,Brock University Campus,0,,Henley Regatta,summer_session,0
+2026-08-09,S05,Niagara Falls Clifton Hill,1,,Henley Regatta,summer_session,0
+2026-08-10,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-10,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-10,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-10,S04,Brock University Campus,1,,,summer_session,0
+2026-08-10,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-11,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-11,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-11,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-11,S04,Brock University Campus,1,,,summer_session,0
+2026-08-11,S05,Niagara Falls Clifton Hill,1,,,summer_session,1
+2026-08-12,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-12,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-12,S03,Niagara-on-the-Lake,1,,,summer_session,1
+2026-08-12,S04,Brock University Campus,1,,,summer_session,0
+2026-08-12,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-13,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-13,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-13,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-13,S04,Brock University Campus,1,,,summer_session,0
+2026-08-13,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-14,S01,Downtown St. Catharines,1,,,summer_session,0
+2026-08-14,S02,Port Dalhousie Waterfront,1,,,summer_session,0
+2026-08-14,S03,Niagara-on-the-Lake,1,,,summer_session,0
+2026-08-14,S04,Brock University Campus,1,,,summer_session,1
+2026-08-14,S05,Niagara Falls Clifton Hill,1,,,summer_session,0
+2026-08-15,S01,Downtown St. Catharines,1,,,break,0
+2026-08-15,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-15,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-15,S04,Brock University Campus,0,,,break,0
+2026-08-15,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-16,S01,Downtown St. Catharines,1,,,break,0
+2026-08-16,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-16,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-16,S04,Brock University Campus,0,,,break,0
+2026-08-16,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-17,S01,Downtown St. Catharines,1,,,break,0
+2026-08-17,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-17,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-17,S04,Brock University Campus,1,,,break,0
+2026-08-17,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-18,S01,Downtown St. Catharines,1,,,break,0
+2026-08-18,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-18,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-18,S04,Brock University Campus,1,,,break,0
+2026-08-18,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-19,S01,Downtown St. Catharines,1,,,break,0
+2026-08-19,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-19,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-19,S04,Brock University Campus,1,,,break,0
+2026-08-19,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-20,S01,Downtown St. Catharines,1,,,break,0
+2026-08-20,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-20,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-20,S04,Brock University Campus,1,,,break,0
+2026-08-20,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-21,S01,Downtown St. Catharines,1,,,break,0
+2026-08-21,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-21,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-21,S04,Brock University Campus,1,,,break,0
+2026-08-21,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-22,S01,Downtown St. Catharines,1,,,break,0
+2026-08-22,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-22,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-22,S04,Brock University Campus,0,,,break,0
+2026-08-22,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-23,S01,Downtown St. Catharines,1,,,break,0
+2026-08-23,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-23,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-23,S04,Brock University Campus,0,,,break,0
+2026-08-23,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-24,S01,Downtown St. Catharines,1,,,break,0
+2026-08-24,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-24,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-24,S04,Brock University Campus,1,,,break,0
+2026-08-24,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-25,S01,Downtown St. Catharines,1,,,break,0
+2026-08-25,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-25,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-25,S04,Brock University Campus,1,,,break,0
+2026-08-25,S05,Niagara Falls Clifton Hill,1,,,break,1
+2026-08-26,S01,Downtown St. Catharines,1,,,break,0
+2026-08-26,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-26,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-26,S04,Brock University Campus,1,,,break,0
+2026-08-26,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-27,S01,Downtown St. Catharines,1,,,break,0
+2026-08-27,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-27,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-27,S04,Brock University Campus,1,,,break,0
+2026-08-27,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-28,S01,Downtown St. Catharines,1,,,break,0
+2026-08-28,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-28,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-28,S04,Brock University Campus,1,,,break,0
+2026-08-28,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-29,S01,Downtown St. Catharines,1,,,break,0
+2026-08-29,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-29,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-29,S04,Brock University Campus,0,,,break,0
+2026-08-29,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-30,S01,Downtown St. Catharines,1,,,break,0
+2026-08-30,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-30,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-30,S04,Brock University Campus,0,,,break,0
+2026-08-30,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-08-31,S01,Downtown St. Catharines,1,,,break,0
+2026-08-31,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-08-31,S03,Niagara-on-the-Lake,1,,,break,0
+2026-08-31,S04,Brock University Campus,1,,,break,0
+2026-08-31,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-09-01,S01,Downtown St. Catharines,1,,,break,0
+2026-09-01,S02,Port Dalhousie Waterfront,1,,,break,1
+2026-09-01,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-01,S04,Brock University Campus,1,,,break,0
+2026-09-01,S05,Niagara Falls Clifton Hill,1,,,break,1
+2026-09-02,S01,Downtown St. Catharines,1,,,break,0
+2026-09-02,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-09-02,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-02,S04,Brock University Campus,1,,,break,1
+2026-09-02,S05,Niagara Falls Clifton Hill,1,,,break,1
+2026-09-03,S01,Downtown St. Catharines,1,,,break,0
+2026-09-03,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-09-03,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-03,S04,Brock University Campus,1,,,break,0
+2026-09-03,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-09-04,S01,Downtown St. Catharines,1,,,break,0
+2026-09-04,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-09-04,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-04,S04,Brock University Campus,1,,,break,0
+2026-09-04,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-09-05,S01,Downtown St. Catharines,1,,,break,1
+2026-09-05,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-09-05,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-05,S04,Brock University Campus,0,,,break,0
+2026-09-05,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-09-06,S01,Downtown St. Catharines,1,,,break,0
+2026-09-06,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-09-06,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-06,S04,Brock University Campus,0,,,break,0
+2026-09-06,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-09-07,S01,Downtown St. Catharines,1,Labour Day,,break,0
+2026-09-07,S02,Port Dalhousie Waterfront,1,Labour Day,,break,0
+2026-09-07,S03,Niagara-on-the-Lake,1,Labour Day,,break,0
+2026-09-07,S04,Brock University Campus,0,Labour Day,,break,0
+2026-09-07,S05,Niagara Falls Clifton Hill,1,Labour Day,,break,0
+2026-09-08,S01,Downtown St. Catharines,1,,,break,0
+2026-09-08,S02,Port Dalhousie Waterfront,1,,,break,0
+2026-09-08,S03,Niagara-on-the-Lake,1,,,break,0
+2026-09-08,S04,Brock University Campus,1,,,break,1
+2026-09-08,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-09-09,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-09,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-09,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-09,S04,Brock University Campus,1,,,classes,0
+2026-09-09,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-10,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-10,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-10,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-10,S04,Brock University Campus,1,,,classes,0
+2026-09-10,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-11,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-11,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-11,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-11,S04,Brock University Campus,1,,,classes,0
+2026-09-11,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-12,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-12,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-12,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-12,S04,Brock University Campus,0,,,classes,0
+2026-09-12,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-13,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-13,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-13,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-13,S04,Brock University Campus,0,,,classes,0
+2026-09-13,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-14,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-14,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-14,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-14,S04,Brock University Campus,1,,,classes,0
+2026-09-14,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-15,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-15,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-15,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-15,S04,Brock University Campus,1,,,classes,0
+2026-09-15,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-09-16,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-16,S02,Port Dalhousie Waterfront,1,,,classes,1
+2026-09-16,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-16,S04,Brock University Campus,1,,,classes,0
+2026-09-16,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-17,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-17,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-17,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-17,S04,Brock University Campus,1,,,classes,0
+2026-09-17,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-09-18,S01,Downtown St. Catharines,1,,Grape & Wine Festival,classes,0
+2026-09-18,S02,Port Dalhousie Waterfront,1,,Grape & Wine Festival,classes,0
+2026-09-18,S03,Niagara-on-the-Lake,1,,Grape & Wine Festival,classes,0
+2026-09-18,S04,Brock University Campus,1,,Grape & Wine Festival,classes,0
+2026-09-18,S05,Niagara Falls Clifton Hill,1,,Grape & Wine Festival,classes,0
+2026-09-19,S01,Downtown St. Catharines,1,,Grape & Wine Festival,classes,0
+2026-09-19,S02,Port Dalhousie Waterfront,1,,Grape & Wine Festival,classes,0
+2026-09-19,S03,Niagara-on-the-Lake,1,,Grape & Wine Festival,classes,0
+2026-09-19,S04,Brock University Campus,0,,Grape & Wine Festival,classes,0
+2026-09-19,S05,Niagara Falls Clifton Hill,1,,Grape & Wine Festival,classes,0
+2026-09-20,S01,Downtown St. Catharines,1,,Grape & Wine Festival,classes,0
+2026-09-20,S02,Port Dalhousie Waterfront,1,,Grape & Wine Festival,classes,0
+2026-09-20,S03,Niagara-on-the-Lake,1,,Grape & Wine Festival,classes,0
+2026-09-20,S04,Brock University Campus,0,,Grape & Wine Festival,classes,0
+2026-09-20,S05,Niagara Falls Clifton Hill,1,,Grape & Wine Festival,classes,0
+2026-09-21,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-21,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-21,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-21,S04,Brock University Campus,1,,,classes,0
+2026-09-21,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-22,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-22,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-22,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-22,S04,Brock University Campus,1,,,classes,0
+2026-09-22,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-23,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-23,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-23,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-23,S04,Brock University Campus,1,,,classes,0
+2026-09-23,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-24,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-24,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-24,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-24,S04,Brock University Campus,1,,,classes,0
+2026-09-24,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-25,S01,Downtown St. Catharines,1,,Grape & Wine Festival,classes,0
+2026-09-25,S02,Port Dalhousie Waterfront,1,,Grape & Wine Festival,classes,0
+2026-09-25,S03,Niagara-on-the-Lake,1,,Grape & Wine Festival,classes,0
+2026-09-25,S04,Brock University Campus,1,,Grape & Wine Festival,classes,0
+2026-09-25,S05,Niagara Falls Clifton Hill,1,,Grape & Wine Festival,classes,0
+2026-09-26,S01,Downtown St. Catharines,1,,Grape & Wine Festival,classes,0
+2026-09-26,S02,Port Dalhousie Waterfront,1,,Grape & Wine Festival,classes,0
+2026-09-26,S03,Niagara-on-the-Lake,1,,Grape & Wine Festival,classes,0
+2026-09-26,S04,Brock University Campus,0,,Grape & Wine Festival,classes,0
+2026-09-26,S05,Niagara Falls Clifton Hill,1,,Grape & Wine Festival,classes,0
+2026-09-27,S01,Downtown St. Catharines,1,,Grape & Wine Festival,classes,0
+2026-09-27,S02,Port Dalhousie Waterfront,1,,Grape & Wine Festival,classes,0
+2026-09-27,S03,Niagara-on-the-Lake,1,,Grape & Wine Festival,classes,0
+2026-09-27,S04,Brock University Campus,0,,Grape & Wine Festival,classes,0
+2026-09-27,S05,Niagara Falls Clifton Hill,1,,Grape & Wine Festival,classes,0
+2026-09-28,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-28,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-28,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-28,S04,Brock University Campus,1,,,classes,0
+2026-09-28,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-29,S01,Downtown St. Catharines,1,,,classes,1
+2026-09-29,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-29,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-09-29,S04,Brock University Campus,1,,,classes,0
+2026-09-29,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-09-30,S01,Downtown St. Catharines,1,,,classes,0
+2026-09-30,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-09-30,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-09-30,S04,Brock University Campus,1,,,classes,0
+2026-09-30,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-01,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-01,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-01,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-01,S04,Brock University Campus,1,,,classes,0
+2026-10-01,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-02,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-02,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-02,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-02,S04,Brock University Campus,1,,,classes,0
+2026-10-02,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-03,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-03,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-03,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-03,S04,Brock University Campus,0,,,classes,0
+2026-10-03,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-04,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-04,S02,Port Dalhousie Waterfront,1,,,classes,1
+2026-10-04,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-04,S04,Brock University Campus,0,,,classes,0
+2026-10-04,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-05,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-05,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-05,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-05,S04,Brock University Campus,1,,,classes,0
+2026-10-05,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-06,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-06,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-06,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-06,S04,Brock University Campus,1,,,classes,0
+2026-10-06,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-07,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-07,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-07,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-07,S04,Brock University Campus,1,,,classes,0
+2026-10-07,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-08,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-08,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-08,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-08,S04,Brock University Campus,1,,,classes,0
+2026-10-08,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-09,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-09,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-09,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-09,S04,Brock University Campus,1,,,classes,0
+2026-10-09,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-10,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-10,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-10,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-10,S04,Brock University Campus,0,,,classes,0
+2026-10-10,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-11,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-11,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-11,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-11,S04,Brock University Campus,0,,,classes,0
+2026-10-11,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-10-12,S01,Downtown St. Catharines,1,Thanksgiving,,reading_week,0
+2026-10-12,S02,Port Dalhousie Waterfront,1,Thanksgiving,,reading_week,0
+2026-10-12,S03,Niagara-on-the-Lake,1,Thanksgiving,,reading_week,0
+2026-10-12,S04,Brock University Campus,0,Thanksgiving,,reading_week,0
+2026-10-12,S05,Niagara Falls Clifton Hill,1,Thanksgiving,,reading_week,0
+2026-10-13,S01,Downtown St. Catharines,1,,,reading_week,1
+2026-10-13,S02,Port Dalhousie Waterfront,1,,,reading_week,0
+2026-10-13,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-10-13,S04,Brock University Campus,1,,,reading_week,0
+2026-10-13,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-10-14,S01,Downtown St. Catharines,1,,,reading_week,1
+2026-10-14,S02,Port Dalhousie Waterfront,1,,,reading_week,0
+2026-10-14,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-10-14,S04,Brock University Campus,1,,,reading_week,0
+2026-10-14,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-10-15,S01,Downtown St. Catharines,1,,,reading_week,0
+2026-10-15,S02,Port Dalhousie Waterfront,1,,,reading_week,0
+2026-10-15,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-10-15,S04,Brock University Campus,1,,,reading_week,0
+2026-10-15,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-10-16,S01,Downtown St. Catharines,1,,,reading_week,0
+2026-10-16,S02,Port Dalhousie Waterfront,1,,,reading_week,0
+2026-10-16,S03,Niagara-on-the-Lake,1,,,reading_week,0
+2026-10-16,S04,Brock University Campus,1,,,reading_week,0
+2026-10-16,S05,Niagara Falls Clifton Hill,1,,,reading_week,0
+2026-10-17,S01,Downtown St. Catharines,1,,,classes,1
+2026-10-17,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-17,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-17,S04,Brock University Campus,0,,,classes,0
+2026-10-17,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-18,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-18,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-18,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-18,S04,Brock University Campus,0,,,classes,0
+2026-10-18,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-19,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-19,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-19,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-19,S04,Brock University Campus,1,,,classes,0
+2026-10-19,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-20,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-20,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-20,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-20,S04,Brock University Campus,1,,,classes,0
+2026-10-20,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-21,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-21,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-21,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-21,S04,Brock University Campus,1,,,classes,0
+2026-10-21,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-22,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-22,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-22,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-22,S04,Brock University Campus,1,,,classes,0
+2026-10-22,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-23,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-23,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-23,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-23,S04,Brock University Campus,1,,,classes,0
+2026-10-23,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-24,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-24,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-24,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-24,S04,Brock University Campus,0,,,classes,0
+2026-10-24,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-25,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-25,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-25,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-25,S04,Brock University Campus,0,,,classes,0
+2026-10-25,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-26,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-26,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-26,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-26,S04,Brock University Campus,1,,,classes,0
+2026-10-26,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-27,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-27,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-27,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-27,S04,Brock University Campus,1,,,classes,0
+2026-10-27,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-28,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-28,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-28,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-28,S04,Brock University Campus,1,,,classes,1
+2026-10-28,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-29,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-29,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-29,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-29,S04,Brock University Campus,1,,,classes,0
+2026-10-29,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-30,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-30,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-30,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-30,S04,Brock University Campus,1,,,classes,0
+2026-10-30,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-10-31,S01,Downtown St. Catharines,1,,,classes,0
+2026-10-31,S02,Port Dalhousie Waterfront,1,,,classes,0
+2026-10-31,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-10-31,S04,Brock University Campus,0,,,classes,0
+2026-10-31,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-01,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-01,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-01,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-01,S04,Brock University Campus,0,,,classes,0
+2026-11-01,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-02,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-02,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-02,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-11-02,S04,Brock University Campus,1,,,classes,0
+2026-11-02,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-03,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-03,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-03,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-11-03,S04,Brock University Campus,1,,,classes,0
+2026-11-03,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-11-04,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-04,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-04,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-04,S04,Brock University Campus,1,,,classes,0
+2026-11-04,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-05,S01,Downtown St. Catharines,1,,,classes,1
+2026-11-05,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-05,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-11-05,S04,Brock University Campus,1,,,classes,0
+2026-11-05,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-06,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-06,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-06,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-06,S04,Brock University Campus,1,,,classes,0
+2026-11-06,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-07,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-07,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-07,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-07,S04,Brock University Campus,0,,,classes,0
+2026-11-07,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-08,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-08,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-08,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-08,S04,Brock University Campus,0,,,classes,0
+2026-11-08,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-09,S01,Downtown St. Catharines,1,,,classes,1
+2026-11-09,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-09,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-09,S04,Brock University Campus,1,,,classes,0
+2026-11-09,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-10,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-10,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-10,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-10,S04,Brock University Campus,1,,,classes,0
+2026-11-10,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-11,S01,Downtown St. Catharines,1,,,classes,1
+2026-11-11,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-11,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-11,S04,Brock University Campus,1,,,classes,0
+2026-11-11,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-12,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-12,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-12,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-12,S04,Brock University Campus,1,,,classes,0
+2026-11-12,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-13,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-13,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-13,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-13,S04,Brock University Campus,1,,,classes,0
+2026-11-13,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-14,S01,Downtown St. Catharines,1,,,classes,1
+2026-11-14,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-14,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-14,S04,Brock University Campus,0,,,classes,0
+2026-11-14,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-15,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-15,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-15,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-15,S04,Brock University Campus,0,,,classes,0
+2026-11-15,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-16,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-16,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-16,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-16,S04,Brock University Campus,1,,,classes,1
+2026-11-16,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-17,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-17,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-17,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-17,S04,Brock University Campus,1,,,classes,0
+2026-11-17,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-18,S01,Downtown St. Catharines,1,,,classes,1
+2026-11-18,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-18,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-18,S04,Brock University Campus,1,,,classes,0
+2026-11-18,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-11-19,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-19,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-19,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-19,S04,Brock University Campus,1,,,classes,0
+2026-11-19,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-20,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-20,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-20,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-20,S04,Brock University Campus,1,,,classes,1
+2026-11-20,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-21,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-21,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-21,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-21,S04,Brock University Campus,0,,,classes,0
+2026-11-21,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-22,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-22,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-22,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-22,S04,Brock University Campus,0,,,classes,0
+2026-11-22,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-23,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-23,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-23,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-23,S04,Brock University Campus,1,,,classes,0
+2026-11-23,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-24,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-24,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-24,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-24,S04,Brock University Campus,1,,,classes,0
+2026-11-24,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-25,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-25,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-25,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-25,S04,Brock University Campus,1,,,classes,0
+2026-11-25,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-26,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-26,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-26,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-26,S04,Brock University Campus,1,,,classes,0
+2026-11-26,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-27,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-27,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-27,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-27,S04,Brock University Campus,1,,,classes,0
+2026-11-27,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-28,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-28,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-28,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-28,S04,Brock University Campus,0,,,classes,0
+2026-11-28,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-29,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-29,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-29,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-29,S04,Brock University Campus,0,,,classes,0
+2026-11-29,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-11-30,S01,Downtown St. Catharines,1,,,classes,0
+2026-11-30,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-11-30,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-11-30,S04,Brock University Campus,1,,,classes,0
+2026-11-30,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-12-01,S01,Downtown St. Catharines,1,,,classes,0
+2026-12-01,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-12-01,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-12-01,S04,Brock University Campus,1,,,classes,0
+2026-12-01,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-12-02,S01,Downtown St. Catharines,1,,,classes,0
+2026-12-02,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-12-02,S03,Niagara-on-the-Lake,1,,,classes,1
+2026-12-02,S04,Brock University Campus,1,,,classes,0
+2026-12-02,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-12-03,S01,Downtown St. Catharines,1,,,classes,1
+2026-12-03,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-12-03,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-12-03,S04,Brock University Campus,1,,,classes,1
+2026-12-03,S05,Niagara Falls Clifton Hill,1,,,classes,1
+2026-12-04,S01,Downtown St. Catharines,1,,,classes,0
+2026-12-04,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-12-04,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-12-04,S04,Brock University Campus,1,,,classes,0
+2026-12-04,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-12-05,S01,Downtown St. Catharines,1,,,classes,0
+2026-12-05,S02,Port Dalhousie Waterfront,0,,,classes,0
+2026-12-05,S03,Niagara-on-the-Lake,1,,,classes,0
+2026-12-05,S04,Brock University Campus,0,,,classes,0
+2026-12-05,S05,Niagara Falls Clifton Hill,1,,,classes,0
+2026-12-06,S01,Downtown St. Catharines,1,,,break,0
+2026-12-06,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-06,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-06,S04,Brock University Campus,0,,,break,0
+2026-12-06,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-07,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-07,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-07,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-07,S04,Brock University Campus,1,,,exams,0
+2026-12-07,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-08,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-08,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-08,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-08,S04,Brock University Campus,1,,,exams,0
+2026-12-08,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-09,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-09,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-09,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-09,S04,Brock University Campus,1,,,exams,0
+2026-12-09,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-10,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-10,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-10,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-10,S04,Brock University Campus,1,,,exams,0
+2026-12-10,S05,Niagara Falls Clifton Hill,1,,,exams,1
+2026-12-11,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-11,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-11,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-11,S04,Brock University Campus,1,,,exams,0
+2026-12-11,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-12,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-12,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-12,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-12,S04,Brock University Campus,0,,,exams,0
+2026-12-12,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-13,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-13,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-13,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-13,S04,Brock University Campus,0,,,exams,0
+2026-12-13,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-14,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-14,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-14,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-14,S04,Brock University Campus,1,,,exams,0
+2026-12-14,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-15,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-15,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-15,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-15,S04,Brock University Campus,1,,,exams,0
+2026-12-15,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-16,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-16,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-16,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-16,S04,Brock University Campus,1,,,exams,1
+2026-12-16,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-17,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-17,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-17,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-17,S04,Brock University Campus,1,,,exams,0
+2026-12-17,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-18,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-18,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-18,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-18,S04,Brock University Campus,1,,,exams,0
+2026-12-18,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-19,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-19,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-19,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-19,S04,Brock University Campus,0,,,exams,0
+2026-12-19,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-20,S01,Downtown St. Catharines,1,,,exams,0
+2026-12-20,S02,Port Dalhousie Waterfront,0,,,exams,0
+2026-12-20,S03,Niagara-on-the-Lake,1,,,exams,0
+2026-12-20,S04,Brock University Campus,0,,,exams,0
+2026-12-20,S05,Niagara Falls Clifton Hill,1,,,exams,0
+2026-12-21,S01,Downtown St. Catharines,1,,,break,0
+2026-12-21,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-21,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-21,S04,Brock University Campus,1,,,break,0
+2026-12-21,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-22,S01,Downtown St. Catharines,1,,,break,0
+2026-12-22,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-22,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-22,S04,Brock University Campus,0,,,break,0
+2026-12-22,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-23,S01,Downtown St. Catharines,1,,,break,0
+2026-12-23,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-23,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-23,S04,Brock University Campus,0,,,break,0
+2026-12-23,S05,Niagara Falls Clifton Hill,1,,,break,1
+2026-12-24,S01,Downtown St. Catharines,1,,,break,0
+2026-12-24,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-24,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-24,S04,Brock University Campus,0,,,break,0
+2026-12-24,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-25,S01,Downtown St. Catharines,0,Christmas Day,,break,0
+2026-12-25,S02,Port Dalhousie Waterfront,0,Christmas Day,,break,0
+2026-12-25,S03,Niagara-on-the-Lake,0,Christmas Day,,break,0
+2026-12-25,S04,Brock University Campus,0,Christmas Day,,break,0
+2026-12-25,S05,Niagara Falls Clifton Hill,0,Christmas Day,,break,0
+2026-12-26,S01,Downtown St. Catharines,1,Boxing Day,,break,0
+2026-12-26,S02,Port Dalhousie Waterfront,0,Boxing Day,,break,0
+2026-12-26,S03,Niagara-on-the-Lake,1,Boxing Day,,break,0
+2026-12-26,S04,Brock University Campus,0,Boxing Day,,break,0
+2026-12-26,S05,Niagara Falls Clifton Hill,1,Boxing Day,,break,0
+2026-12-27,S01,Downtown St. Catharines,1,,,break,0
+2026-12-27,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-27,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-27,S04,Brock University Campus,0,,,break,0
+2026-12-27,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-28,S01,Downtown St. Catharines,1,,,break,0
+2026-12-28,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-28,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-28,S04,Brock University Campus,0,,,break,0
+2026-12-28,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-29,S01,Downtown St. Catharines,1,,,break,1
+2026-12-29,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-29,S03,Niagara-on-the-Lake,1,,,break,1
+2026-12-29,S04,Brock University Campus,0,,,break,0
+2026-12-29,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-30,S01,Downtown St. Catharines,1,,,break,0
+2026-12-30,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-30,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-30,S04,Brock University Campus,0,,,break,0
+2026-12-30,S05,Niagara Falls Clifton Hill,1,,,break,0
+2026-12-31,S01,Downtown St. Catharines,1,,,break,1
+2026-12-31,S02,Port Dalhousie Waterfront,0,,,break,0
+2026-12-31,S03,Niagara-on-the-Lake,1,,,break,0
+2026-12-31,S04,Brock University Campus,0,,,break,0
+2026-12-31,S05,Niagara Falls Clifton Hill,1,,,break,0
